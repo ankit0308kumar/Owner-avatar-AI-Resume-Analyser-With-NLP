@@ -5,11 +5,11 @@
 • Please do ⭐ the repository, if it helped you in anyway.
 
 ## Preview
-![Click HERE To View](https://github.com/Akash1070/AI-Resume-Analyser-With-NLP/blob/main/Screenshot.png)
+![Click HERE To View](https://github.com/ankit0308kumar/AI-Resume-Analyser-With-NLP/blob/main/Screenshot.png)
 
 ## Authors
 
-- [@Akash Kumar Jha](https://github.com/Akash1070)
+- [@Ankit Kumar](https://github.com/ankit0308kumar)
 
 
 ## Deployment
@@ -84,12 +84,11 @@ To run tests, run the following command
 Data Scientist Enthusiast | Petroleum Engineer Graduate | Solving Problems Using Data 
 
 
-# Hi, I'm Akash! 👋
+# Hi, I'm Ankit Kumar! 👋
 
 
 ## 🔗 Links
-[![github](https://img.shields.io/badge/github-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://github.com/Akash1070)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akashkumar107/)
+[![github](https://img.shields.io/badge/github-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://github.com/ankit0308kumar)
 
 ## Tech Stack
 
